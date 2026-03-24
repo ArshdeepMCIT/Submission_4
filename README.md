@@ -5,6 +5,12 @@ This repository contains the deliverables for Submission 4, including preprocess
 This project focuses on classifying malware families using opcode-based features. 
 We applied machine learning models on unigram and bigram opcode representations.
 
+## Payload Archive
+Due to GitHub file size limitations, the scripts,dataset and output archive is
+provided as a GitHub Release asset. Please download the ZIP file from the
+**Releases** section of this repository:</br>
+https://github.com/ArshdeepMCIT/Submission_4/releases/tag/submission_4 </br>
+
 ## Requirements:
 - Python 3.14.3
 - Libraries Used
